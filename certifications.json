@@ -1,0 +1,97 @@
+[
+  {
+    "id": "oracle-cloud-foundations",
+    "title": "Oracle Cloud Infrastructure 2025 Certified Foundations Associate",
+    "shortTitle": "OCI Cloud Foundations Associate",
+    "issuer": "Oracle Corporation",
+    "issuerCategory": "Cloud Architecture & Infrastructure",
+    "issueDate": "October 30, 2025",
+    "validUntil": "October 30, 2027",
+    "credentialId": "103010541OCI25FNDCFA",
+    "verifyUrl": "https://catalog-education.oracle.com",
+    "image": "assets/certifications/oracle_cloud_foundations.png",
+    "issuerLogo": "assets/certifications/logos/oracle_cloud.png",
+    "badgeColor": "#f80000",
+    "accentColor": "#f97316",
+    "learnedPoints": [
+      "Core cloud computing models (IaaS, PaaS, SaaS) and OCI high-availability global architecture",
+      "IAM security access control, compartment isolation policies, and cloud governance"
+    ]
+  },
+  {
+    "id": "redhat-python-programming",
+    "title": "Python Programming with Red Hat (AD141 - RHA)",
+    "shortTitle": "Red Hat Python Programming (AD141)",
+    "issuer": "Red Hat",
+    "issuerCategory": "Enterprise Automation & Scripting",
+    "issueDate": "September 08, 2025",
+    "validUntil": "Lifetime Credential",
+    "credentialId": "AD141-RHA-Ver9.0 (32 Credit Hours)",
+    "verifyUrl": "https://www.credly.com/badges/08ada607-e94c-4017-a18f-a4ee0fefba04",
+    "image": "assets/certifications/redhat_python_programming.png",
+    "issuerLogo": "assets/certifications/logos/redhat.png",
+    "badgeColor": "#ee0000",
+    "accentColor": "#ef4444",
+    "learnedPoints": [
+      "Enterprise Python architecture, functional paradigms, and standard library mastery",
+      "Automated system scripting, Linux environment integration, and REST API testing"
+    ]
+  },
+  {
+    "id": "cisco-c-essentials",
+    "title": "C Essentials 1 — Basics of C Programming",
+    "shortTitle": "Cisco C Essentials 1",
+    "issuer": "Cisco Networking Academy",
+    "issuerCategory": "Systems Programming & Architecture",
+    "issueDate": "September 04, 2025",
+    "validUntil": "Lifetime Credential",
+    "credentialId": "1NC24CD044-CISCO-C1",
+    "verifyUrl": "https://www.netacad.com",
+    "image": "assets/certifications/cisco_c_essentials.png",
+    "issuerLogo": "assets/certifications/logos/cisco.png",
+    "badgeColor": "#049fd9",
+    "accentColor": "#00b4d8",
+    "learnedPoints": [
+      "Low-level memory architecture, bitwise operations, and foundational C syntax",
+      "Pointer manipulation, dynamic heap allocation (malloc/free), and array data structures"
+    ]
+  },
+  {
+    "id": "oracle-java-fundamentals",
+    "title": "Java Fundamentals — English",
+    "shortTitle": "Oracle Java Fundamentals",
+    "issuer": "Oracle Academy",
+    "issuerCategory": "Object-Oriented Software Engineering",
+    "issueDate": "April 25, 2026",
+    "validUntil": "Lifetime Credential",
+    "credentialId": "1NC24CD044-ORACLE-JAVA",
+    "verifyUrl": "https://academy.oracle.com",
+    "image": "assets/certifications/oracle_java_fundamentals.png",
+    "issuerLogo": "assets/certifications/logos/oracle_academy.png",
+    "badgeColor": "#ca8a04",
+    "accentColor": "#eab308",
+    "learnedPoints": [
+      "Object-Oriented Programming (OOP): Inheritance, Polymorphism, and Encapsulation",
+      "Java Collections Framework (ArrayList, HashMap) and structured exception handling"
+    ]
+  },
+  {
+    "id": "vibexathon-hackathon",
+    "title": "VibeXathon 1.0 — 24-Hour State Level Hackathon",
+    "shortTitle": "VibeXathon 1.0 Hackathon Award",
+    "issuer": "NCET & VibeXathon",
+    "issuerCategory": "Rapid Prototyping & AI Hackathon",
+    "issueDate": "March 17, 2026",
+    "validUntil": "Honorary Recognition",
+    "credentialId": "NCET-VX26-APP-HAZIBEE",
+    "verifyUrl": "https://nagarjunaeducation.com",
+    "image": "assets/certifications/vibexathon_hackathon_appreciation.png",
+    "issuerLogo": "assets/certifications/logos/vibexathon.png",
+    "badgeColor": "#8b5cf6",
+    "accentColor": "#a855f7",
+    "learnedPoints": [
+      "24-hour sprint prototyping: rapid software engineering and machine learning deployment",
+      "Cross-functional agile teamwork, Git version control, and technical jury pitching"
+    ]
+  }
+]

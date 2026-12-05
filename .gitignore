@@ -1,0 +1,6 @@
+# Backup archives & OS/temp files
+*.zip
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
