@@ -946,10 +946,15 @@ body {
 }
 
 /* Project Cards */
+.projects-scroll-panel {
+  justify-content: flex-start;
+  padding: 1.5rem 0.25rem 5.5rem 0.5rem;
+}
+
 .editorial-project-list {
   display: flex;
   flex-direction: column;
-  gap: 1.8rem;
+  gap: 1.4rem;
   width: 100%;
 }
 
@@ -957,7 +962,7 @@ body {
   background: var(--bg-surface);
   border: 1px solid var(--border-light);
   border-radius: 16px;
-  padding: 1.8rem 2rem;
+  padding: 1.65rem 1.85rem;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
   transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
 }
@@ -972,6 +977,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.55rem;
   margin-bottom: 0.8rem;
 }
 
@@ -984,6 +991,7 @@ body {
 
 .project-tags {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.5rem;
 }
 

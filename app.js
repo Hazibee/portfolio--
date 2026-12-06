@@ -266,41 +266,61 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // --- Project Modal Details Data ---
   const projectDetails = {
-    neuroscan: {
-      title: 'NeuroScan Vision AI',
-      subtitle: 'Deep Learning Medical Image Segmentation & Anomaly Detection',
-      tags: ['PyTorch', 'ResNet-50', 'U-Net', 'OpenCV', 'Streamlit'],
-      summary: 'An autonomous medical computer vision pipeline designed for dense pathological feature extraction and anomaly boundary localization.',
+    petAdoption: {
+      title: 'Pet Adoption Management System',
+      subtitle: 'Relational Database Architecture & Workflow System (04/2025 – 06/2025)',
+      tags: ['SQL', 'MySQL', 'DBMS', 'Relational Database Design', 'CRUD Operations'],
+      repoUrl: 'https://github.com/Hazibee',
+      summary: 'Architected a structured relational database schema in SQL and MySQL to manage comprehensive pet profiles, medical histories, adopter verification records, and adoption status workflows.',
       architecture: [
-        'Modified U-Net backbone with pre-trained ResNet-50 encoders for feature extraction across varying spatial scales.',
-        'Custom loss function integrating Dice Loss and Focal Loss to counter severe foreground-background class imbalance.',
-        'Automated Grad-CAM heatmaps generating explainable visual rationales for clinical validation.'
+        'Designed normalized relational tables connecting pet profiles, medical records, and adopter verification workflows with full CRUD support.',
+        'Enforced referential integrity across foreign-key relationships to keep shelter and adoption records consistent.',
+        'Optimized SQL indexing and relational queries to improve record lookup speed and retrieval efficiency.'
       ],
-      metrics: 'Achieved 94.8% validation accuracy and 0.89 mean Dice coefficient on multi-modal diagnostic sets.'
+      metricsLabel: 'Key Highlights',
+      metrics: 'Full CRUD lifecycle support, normalized DBMS schema, enforced referential integrity, and indexed SQL retrieval.'
     },
-    insightflow: {
-      title: 'InsightFlow Engine',
-      subtitle: 'High-Throughput Real-Time Predictive Analytics System',
-      tags: ['Python', 'FastAPI', 'Pandas', 'Scikit-Learn', 'Docker', 'Redis'],
-      summary: 'A resilient microservice architecture for ingesting streaming event payloads, calculating dynamic rolling features, and predicting multivariate trends with sub-15ms inference latency.',
+    hostelManagement: {
+      title: 'Hostel Management System',
+      subtitle: 'Digital Student Records & Operations System (04/2026 – 06/2026)',
+      tags: ['Student Records', 'Database Management', 'Workflow Digitization'],
+      repoUrl: 'https://github.com/Hazibee',
+      summary: 'Created a digital hostel management system to store student data centrally, replace manual paper-based processes, minimize errors and data loss, and provide fast, secure access to records.',
       architecture: [
-        'Asynchronous event ingestion utilizing FastAPI and Redis caching queues.',
-        'Automated feature engineering pipeline with real-time concept drift detection.',
-        'Configurable alert thresholds dispatching automated webhooks for operational anomalies.'
+        'Replaced time-consuming manual hostel record-keeping with structured digital data storage.',
+        'Simplified lookup and access to student details while reducing manual entry mistakes and data loss.',
+        'Digitized core hostel management operations for reliable day-to-day administration.'
       ],
-      metrics: 'Handles 10,000+ requests/sec with 99.9% uptime in local stress testing.'
+      metricsLabel: 'Key Highlights',
+      metrics: 'Successfully digitized manual hostel operations into a centralized, easier-to-access digital system.'
     },
-    auranlp: {
-      title: 'AuraNLP Intelligent Assistant',
-      subtitle: 'Contextual RAG Knowledge Retrieval System',
-      tags: ['Transformers', 'LangChain', 'FAISS Vector DB', 'Python', 'HuggingFace'],
-      summary: 'A robust Retrieval-Augmented Generation assistant engineered to ingest dense academic curricula and documentation, providing hallucination-resistant factual responses with verified source citations.',
+    privacyGuard: {
+      title: 'PrivacyGuard AI',
+      subtitle: 'PII Detection & Data Sanitization Firewall — Hackathon Finalist (12/2026)',
+      tags: ['Python', 'Streamlit', 'PII Detection', 'Data Sanitization'],
+      repoUrl: 'https://github.com/Hazibee/PrivacyGuard-AI-',
+      summary: 'Built with a team at the Detect Sensitive Information Hackathon: an autonomous firewall that detects sensitive Personal Identifiable Information (PII) and sanitizes it safely.',
       architecture: [
-        'Document chunking and hierarchical semantic embedding via sentence-transformers.',
-        'High-speed approximate nearest neighbor vector indexing powered by FAISS.',
-        'Custom prompt guardrails to reject out-of-domain queries and maintain academic integrity.'
+        'Automated PII scanning pipeline to detect sensitive personal information before exposure.',
+        'Sanitization logic to mask or redact detected sensitive fields consistently.',
+        'Built and styled the interactive Streamlit frontend interface for testing and live demonstration.'
       ],
-      metrics: 'Zero hallucination on syllabus benchmarks with under 1.2s average response latency.'
+      metricsLabel: 'Hackathon Outcome',
+      metrics: 'Finalist — Detect Sensitive Information Hackathon (12/2026).'
+    },
+    aeroGuard: {
+      title: 'AeroGuard AI',
+      subtitle: 'Detection & Mission Reliability Enhancement — Digital Twin Prototype (11/2026)',
+      tags: ['Python', 'Digital Twin', 'Health Monitoring', 'Reliability'],
+      repoUrl: 'https://github.com/Hazibee/AeroGuard-AI',
+      summary: 'Developed a software-based digital twin prototype focused on aero piston monitoring, fault detection, and mission reliability enhancement.',
+      architecture: [
+        'Software-based digital twin workflow modeling aero piston operating behavior and reliability parameters.',
+        'Focused on structured fault detection logic and dependable prototype behavior.',
+        'Built and demonstrated during the Detection and Mission Reliability Enhancement Hackathon.'
+      ],
+      metricsLabel: 'Hackathon Outcome',
+      metrics: 'Participant — Detection and Mission Reliability Enhancement Hackathon (11/2026).'
     }
   };
 
@@ -465,11 +485,11 @@ document.addEventListener('DOMContentLoaded', () => {
       </div>
 
       <div style="background: var(--bg-elevated); padding: 1rem 1.4rem; border-radius: 10px; font-size: 0.85rem; color: var(--text-primary); margin-bottom: 1.8rem;">
-        <strong>Performance Metrics:</strong> ${data.metrics}
+        <strong>${data.metricsLabel || 'Project Highlights'}:</strong> ${data.metrics}
       </div>
 
       <div style="display: flex; gap: 1rem; align-items: center;">
-        <a href="https://github.com/Hazibee" target="_blank" rel="noopener" class="submit-btn" style="text-decoration: none; padding: 10px 22px;">
+        <a href="${data.repoUrl || 'https://github.com/Hazibee'}" target="_blank" rel="noopener noreferrer" class="submit-btn" style="text-decoration: none; padding: 10px 22px;">
           <span>Explore Repository</span>
           <span>&rarr;</span>
         </a>
